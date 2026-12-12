@@ -1,3 +1,7 @@
+[![Title card](title-card.png)](https://github.com/musclehed03)
+
+[github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
+
 # Reddit Boy
 
 **Snoo rides again.** A nostalgic, tasteful nod to Atari's *Paperboy* (arcade 1985 / NES 1988), reimagined in the world of Reddit — built for [Reddit's Game of the Day Hackathon](https://redditgameofday2026.devpost.com/) (deadline Dec 8, 2026, 8:00 PM CT).
